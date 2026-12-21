@@ -1,0 +1,36 @@
+# --- Real survey microdata: NEVER commit (terms of use) ---
+data_real/
+**/data_real/
+raw_klips/
+raw_piaac/
+raw_cfps/
+piaac_docs/
+eklips*.dta
+*.dta
+prgdeup*
+prgkorp*
+prg*.csv
+prg*.zip
+prg*.csv.gz
+CFPS*.xlsx
+CFPS*.csv
+*CFPS data*
+*work hours*
+*.sav
+*.sas7bdat
+
+# --- Lecture slides (copyright) ---
+LE*_2026*.pdf
+
+# --- System / editor files ---
+.DS_Store
+__pycache__/
+*.pyc
+~$*
+.venv/
+.vscode/
+
+# --- Private presentation prep (not for the repo) ---
+study-guide/
+*Study_Guide*
+ERKLAERUNG.md
